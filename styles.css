@@ -1,0 +1,56 @@
+nav.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+body{
+    background-color:  #000000 ;
+    color: white;
+    padding-top: 50px;
+
+}
+
+.conteudo {
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+}
+
+.texto {
+  flex: 1; /* ocupa o espaço restante */
+  font-size: clamp(1rem, 1.2vw, 2rem);
+  line-height: 1.4;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 3vw, 4rem); /* título ajusta com tela */
+  margin-bottom: 20px;
+}
+
+img {
+  flex-shrink: 0; /* impede encolher demais */
+  width: clamp(80px, 25%, 250px); /* ajusta entre 100px e 250px */
+  height: auto;
+  object-fit: contain;
+}
+
+
+.cards {
+  margin-top: 100px;
+  margin: 10px;
+  font-size: clamp(0.8rem, 1rem, 2rem);
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.oculto {
+  display: none;
+}
+

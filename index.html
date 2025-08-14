@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Site responsivo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar col-12 position-fixed navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid col-11 m-auto">
+        <a class="navbar-brand" href="#">Meu site</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+            <a class="nav-link" href="#">Home</a>
+            <a class="nav-link" href="#">Caracteristicas</a>
+
+          </div>
+        </div>
+      </div>
+    </nav>
+
+  <div class="conteudo">
+    <div class="texto">
+      <h1>Melhores ideias para o PATP</h1>
+      <p>Fiquei com muitas dúvidas sobre como estruturar o site, então decidi focar em apresentar informações sobre nossas principais ideias para o PATP. A proposta que vamos seguir, no entanto, permanecerá em sigilo por enquanto.</p>
+    </div>
+  <img src="patp.jfif">
+  </div>
+
+  <div class="cards">
+  <div class="card bg-dark text-white" style="width: 18rem;">
+    <img src="app-viagem.jfif" class="card-img-top" alt="viagem">
+    <div class="card-body">
+      <h5 class="card-title">Site de Viagem</h5>
+      <p class="card-text oculto">Essa pareceu a ideia mais promissora, pois terá como diferencial o uso de uma API do Google Maps ou de outra ferramenta de mapas, permitindo extrair informações como a distância das viagens e utilizá-las para calcular os custos. A proposta do site é vender pacotes de viagem com base nessas informações e em outros detalhes relevantes.</p>
+      <a href="#" class="btn btn-primary btn-mais">Visualizar mais</a>
+    </div>
+  </div>
+
+  <div class="card bg-dark text-white" style="width: 18rem;">
+    <img src="investimento.jfif" class="card-img-top" alt="investimento">
+    <div class="card-body">
+      <h5 class="card-title">Site de Investimentos</h5>
+      <p class="card-text oculto">O site de investimentos foi o primeiro que descartamos. No começo parecia legal e diferente, mas quando pensamos em como realmente fazer, percebemos que ia envolver MUITA matemática (não é pra gente)</p>
+      <a href="#" class="btn btn-primary btn-mais">Visualizar mais</a>
+    </div>
+  </div>
+
+  <div class="card bg-dark text-white" style="width: 18rem;">
+    <img src="joalheria.jfif" class="card-img-top" alt="joalheria">
+    <div class="card-body">
+      <h5 class="card-title">Joalheria</h5>
+      <p class="card-text oculto">Joalheria foi a ideia mais comum entre as finalistas. Seria um site simples, com informações sobre cada produto, nada muito inovador. Mas justamente por ser algo mais comum, poderíamos focar em outros diferenciais, como verificação de usuário ou segurança dos dados bancários.</p>
+      <a href="#" class="btn btn-primary btn-mais">Visualizar mais</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // seleciona todos os botões "Visualizar mais"
+  const botoes = document.querySelectorAll('.btn-mais');
+
+  botoes.forEach(botao => {
+    botao.addEventListener('click', function(e) {
+      e.preventDefault(); // impede o link de navegar
+      const paragrafo = this.previousElementSibling; // pega o <p> antes do botão
+
+      if (paragrafo.style.display === 'block') {
+        paragrafo.style.display = 'none';
+        this.textContent = 'Visualizar mais';
+      } else {
+        paragrafo.style.display = 'block';
+        this.textContent = 'Visualizar menos';
+      }
+    });
+  });
+</script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>
